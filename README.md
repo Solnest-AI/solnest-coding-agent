@@ -1,3 +1,5 @@
+For Claude Code setup, use the [root installation instructions](https://raw.githubusercontent.com/Solnest-AI/solnest-coding-agent/main/CLAUDE.md). Follow SETUP, including the version and update checks. The nested README describes manual plugin setup.
+
 # Solnest Coding Agent
 
 A team of 10 coding agents for [Claude Code](https://claude.com/claude-code). One lead agent plans the work, builds it, tests it and has a second agent check it. Nine specialists cover the rest: AI features, backend, frontend, design, code review, deployment, security, speed and launch.
